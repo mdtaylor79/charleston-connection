@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Charleston Connection – Family Reunion & Heritage Network</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Official mockup site for The Charleston Connection family reunion: history, next reunion, activities, scholarship, roster, and more.">
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="text-neutral-900 selection:bg-emerald-200/60">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG logo -->
+        <img src="logo.png" alt="The Charleston Connection logo" class="w-10 h-10">
+        <div class="leading-tight">
+          <div class="font-semibold text-xl">The Charleston Connection</div>
+          <div class="text-sm text-neutral-500">Family Reunion & Heritage Network</div>
+        </div>
+      </div>
+      <button id="menuBtn" class="md:hidden rounded-xl border px-3 py-2 text-sm">Menu</button>
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="#about" class="text-sm font-medium hover:text-emerald-700">About</a>
+        <a href="#reunion" class="text-sm font-medium hover:text-emerald-700">Next Reunion</a>
+        <a href="#activities" class="text-sm font-medium hover:text-emerald-700">Activities</a>
+        <a href="#scholarship" class="text-sm font-medium hover:text-emerald-700">Scholarship</a>
+        <a href="#history" class="text-sm font-medium hover:text-emerald-700">History</a>
+        <a href="#roster" class="text-sm font-medium hover:text-emerald-700">Family Roster</a>
+        <a href="#gallery" class="text-sm font-medium hover:text-emerald-700">Gallery</a>
+        <a href="#faq" class="text-sm font-medium hover:text-emerald-700">FAQ</a>
+        <a href="#rsvp" class="rounded-2xl border px-4 py-2 text-sm font-semibold hover:bg-emerald-50">RSVP</a>
+        <a href="#donate" class="rounded-2xl bg-emerald-600 text-white px-4 py-2 text-sm font-semibold hover:bg-emerald-700">Donate</a>
+      </nav>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t">
+      <div class="mx-auto max-w-7xl px-4 py-3 grid grid-cols-2 gap-2">
+        <a href="#about" class="text-sm font-medium py-2">About</a>
+        <a href="#reunion" class="text-sm font-medium py-2">Next Reunion</a>
+        <a href="#activities" class="text-sm font-medium py-2">Activities</a>
+        <a href="#scholarship" class="text-sm font-medium py-2">Scholarship</a>
+        <a href="#history" class="text-sm font-medium py-2">History</a>
+        <a href="#roster" class="text-sm font-medium py-2">Family Roster</a>
+        <a href="#gallery" class="text-sm font-medium py-2">Gallery</a>
+        <a href="#faq" class="text-sm font-medium py-2">FAQ</a>
+        <a href="#rsvp" class="rounded-xl border px-3 py-2 text-sm font-semibold">RSVP</a>
+        <a href="#donate" class="rounded-xl bg-emerald-600 text-white px-3 py-2 text-sm font-semibold">Donate</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-emerald-50 to-white">
+    <div class="mx-auto max-w-7xl px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">Rooted in Legacy. Growing Together.</h1>
+        <p class="mt-4 text-lg text-neutral-700 max-w-prose">
+          Welcome to the official home of <span class="font-semibold">The Charleston Connection</span>.
+          Explore our history, prepare for the next reunion, and help us invest in the next generation.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#rsvp" class="rounded-2xl bg-emerald-600 text-white px-5 py-3 font-semibold hover:bg-emerald-700">RSVP for the Reunion</a>
+          <a href="#roster" class="rounded-2xl border px-5 py-3 font-semibold hover:bg-emerald-50">Join the Family Roster</a>
+        </div>
+        <div class="mt-4 text-sm text-neutral-500">Members portal available for committee, roster, and documents (private access).</div>
+      </div>
+      <div class="relative flex justify-center">
+        <div class="relative bg-white rounded-3xl shadow-xl p-8 w-full max-w-md">
+          <div class="flex items-center gap-3">
+            <img src="logo.png" alt="The Charleston Connection logo" class="w-10 h-10">
+            <div>
+              <div class="text-lg font-semibold">Next Reunion</div>
+              <div class="text-sm text-neutral-500">Dates TBA • Location TBA</div>
+            </div>
+          </div>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li>• Welcome banquet & awards</li>
+            <li>• Outdoor picnic & family games</li>
+            <li>• Heritage night & oral histories</li>
+            <li>• Worship & memorial service</li>
+          </ul>
+          <a href="#reunion" class="mt-6 inline-block rounded-xl border px-4 py-2 font-semibold hover:bg-emerald-50">See the draft agenda</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">About The Charleston Connection</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">A multi-generational reunion honoring our roots and building our future.</p>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-6 shadow-sm bg-white">
+        <div class="font-semibold">Mission</div>
+        <p class="mt-2 text-sm text-neutral-600">Strengthen family bonds through meaningful gatherings, shared history, and service to one another.</p>
+      </div>
+      <div class="rounded-2xl border p-6 shadow-sm bg-white">
+        <div class="font-semibold">Vision</div>
+        <p class="mt-2 text-sm text-neutral-600">A connected family that preserves heritage, supports education, and celebrates achievement.</p>
+      </div>
+      <div class="rounded-2xl border p-6 shadow-sm bg-white">
+        <div class="font-semibold">Values</div>
+        <p class="mt-2 text-sm text-neutral-600">Faith, love, learning, service, and stewardship across generations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REUNION -->
+  <section id="reunion" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Next Reunion</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Draft agenda and logistics to guide planning.</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold text-lg">Draft Agenda</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li>Friday: Meet & Greet | Registration | Icebreakers</li>
+          <li>Saturday AM: Heritage Breakfast | Oral Histories</li>
+          <li>Saturday PM: Picnic & Family Olympics</li>
+          <li>Saturday Night: Banquet & Awards</li>
+          <li>Sunday: Worship | Memorial & Farewell</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold text-lg">Venue Shortlist</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li>Charleston / Savannah coastal resorts (indoor + outdoor)</li>
+          <li>Columbia: Riverfront & gardens venues</li>
+          <li>Hilton Head / Myrtle Beach family resorts</li>
+        </ul>
+        <a href="#contact" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">Suggest a venue</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section id="activities" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Activities</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Programming to engage every generation.</p>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Family Olympics</div><p class="mt-2 text-sm text-neutral-600">Field games, relay races, and team challenges for all ages.</p></div>
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Talent & Stories</div><p class="mt-2 text-sm text-neutral-600">Talent showcase, heritage night, and recorded oral histories.</p></div>
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Youth Track</div><p class="mt-2 text-sm text-neutral-600">STEM corner, art wall, and mentorship circles.</p></div>
+    </div>
+  </section>
+
+  <!-- SCHOLARSHIP -->
+  <section id="scholarship" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Scholarship Program</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">A formal pathway to support students within the family.</p>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Eligibility</div><p class="mt-2 text-sm text-neutral-600">Enrolled students; service, leadership, or academic merit.</p></div>
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">How to Apply</div><p class="mt-2 text-sm text-neutral-600">Application form, statement, transcript or proof of enrollment.</p><a href="#" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">View requirements</a></div>
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Donate</div><p class="mt-2 text-sm text-neutral-600">Sponsor a student or contribute to the scholarship fund.</p><a href="#donate" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">Give now</a></div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Historical Committee</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Collect, preserve, and share our documents, photos, and artifacts.</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold text-lg">What We Collect</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li>Photos, programs, and reunion memorabilia</li>
+          <li>Oral histories and veteran spotlights</li>
+          <li>Genealogy notes, family tree updates</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold text-lg">How to Contribute</div>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li>Upload scans and media to our secure drive</li>
+          <li>Volunteer to interview elders</li>
+          <li>Assist with metadata and captions</li>
+        </ul>
+        <a href="#contact" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">Join the committee</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROSTER -->
+  <section id="roster" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Family Roster</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Help us build an accurate, private directory for event updates.</p>
+    <form class="mt-8 rounded-2xl border p-6 bg-white grid md:grid-cols-2 gap-4" onsubmit="event.preventDefault(); alert('Thanks! Your info will be wired to a form backend in the live site.');">
+      <div>
+        <label class="text-sm font-medium">Full Name</label>
+        <input class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="First Last">
+      </div>
+      <div>
+        <label class="text-sm font-medium">Email</label>
+        <input type="email" class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="you@example.com">
+      </div>
+      <div>
+        <label class="text-sm font-medium">Phone</label>
+        <input class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="(###) ###-####">
+      </div>
+      <div>
+        <label class="text-sm font-medium">City & State</label>
+        <input class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="City, ST">
+      </div>
+      <div class="md:col-span-2">
+        <label class="text-sm font-medium">Family Branch / Lineage</label>
+        <input class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="e.g., Descendants of …">
+      </div>
+      <div class="md:col-span-2">
+        <label class="text-sm font-medium">Volunteer Interests</label>
+        <textarea class="mt-1 w-full rounded-xl border px-3 py-2" rows="3" placeholder="Committees, skills, or ways you can help"></textarea>
+      </div>
+      <button class="md:col-span-2 justify-self-start rounded-2xl bg-emerald-600 text-white px-5 py-2 font-semibold hover:bg-emerald-700">Submit</button>
+      <div class="md:col-span-2 text-xs text-neutral-500">Submitting does not publish your details publicly. Directory access is members-only.</div>
+    </form>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Gallery</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Highlights from past gatherings (placeholders shown).</p>
+    <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 1</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 2</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 3</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 4</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 5</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 6</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 7</div>
+      <div class="aspect-[4/3] rounded-2xl bg-neutral-100 border flex items-center justify-center text-neutral-400">Image 8</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="mx-auto max-w-7xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">FAQ</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Answers to common questions.</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold">How will we choose the location?</div>
+        <p class="mt-2 text-sm text-neutral-600">A committee will shortlist safe venues with indoor/outdoor options, lodging, and accessibility. The family will vote on finalists.</p>
+      </div>
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold">Is there a members-only portal?</div>
+        <p class="mt-2 text-sm text-neutral-600">Yes. Committee docs, roster, and minutes are private. Access is granted after roster submission.</p>
+      </div>
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold">How can I sponsor or donate?</div>
+        <p class="mt-2 text-sm text-neutral-600">Visit the donation section to contribute or request the sponsorship packet. Scholarship gifts are welcomed.</p>
+      </div>
+      <div class="rounded-2xl border p-6 bg-white">
+        <div class="font-semibold">Who leads the Historical Committee?</div>
+        <p class="mt-2 text-sm text-neutral-600">A chair and branch representatives will coordinate archives and oral histories in collaboration with the website team.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATE -->
+  <section id="donate" class="mx-auto max-w-7xl px-4 pb-16">
+    <div class="rounded-3xl bg-emerald-600 text-white p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <div class="text-2xl md:text-3xl font-bold">Support Scholarships & Reunion Costs</div>
+        <p class="mt-2 text-emerald-100 max-w-prose">All gifts help students in our family and offset event expenses. A full financial summary will be shared after the reunion.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="#" class="rounded-2xl bg-white text-emerald-700 px-5 py-3 font-semibold">Give Online</a>
+        <a href="#" class="rounded-2xl border border-white px-5 py-3 font-semibold">Sponsorship Packet</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="mx-auto max-w-7xl px-4 pb-20">
+    <h2 class="text-2xl md:text-3xl font-bold">Contact & Committees</h2>
+    <p class="mt-2 text-neutral-600 max-w-prose">Reach the organizing team or volunteer for a role.</p>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Planning Committee</div><p class="mt-2 text-sm text-neutral-600">Coordinates logistics, budget, and communications.</p><a href="#" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">Email committee</a></div>
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Historical Committee</div><p class="mt-2 text-sm text-neutral-600">Archives, oral histories, and digital preservation.</p><a href="#" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">Volunteer</a></div>
+      <div class="rounded-2xl border p-6 bg-white"><div class="font-semibold">Website Team</div><p class="mt-2 text-sm text-neutral-600">Content updates, roster privacy, and media uploads.</p><a href="#" class="mt-4 inline-block text-sm font-semibold rounded-xl border px-3 py-2 hover:bg-emerald-50">Request access</a></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t">
+    <div class="mx-auto max-w-7xl px-4 py-10 grid md:grid-cols-4 gap-8 text-sm">
+      <div class="col-span-2">
+        <div class="flex items-center gap-3">
+          <img src="logo.png" alt="The Charleston Connection logo" class="w-10 h-10">
+          <div class="font-semibold">The Charleston Connection</div>
+        </div>
+        <p class="mt-3 text-neutral-600 max-w-prose">A living network of family—honoring our past, investing in our present, and building our future.</p>
+      </div>
+      <div>
+        <div class="font-semibold">Explore</div>
+        <ul class="mt-2 space-y-2">
+          <li><a href="#about" class="hover:text-emerald-700">About</a></li>
+          <li><a href="#reunion" class="hover:text-emerald-700">Next Reunion</a></li>
+          <li><a href="#activities" class="hover:text-emerald-700">Activities</a></li>
+          <li><a href="#scholarship" class="hover:text-emerald-700">Scholarship</a></li>
+          <li><a href="#history" class="hover:text-emerald-700">History</a></li>
+          <li><a href="#roster" class="hover:text-emerald-700">Family Roster</a></li>
+          <li><a href="#gallery" class="hover:text-emerald-700">Gallery</a></li>
+          <li><a href="#faq" class="hover:text-emerald-700">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold">Members</div>
+        <ul class="mt-2 space-y-2">
+          <li><a href="#roster" class="hover:text-emerald-700">Submit Roster</a></li>
+          <li><a href="#" class="hover:text-emerald-700">Sign In (coming soon)</a></li>
+          <li><a href="#donate" class="hover:text-emerald-700">Donate</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs text-neutral-500 pb-8">© <span id="year"></span> The Charleston Connection. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    if (menuBtn) {
+      menuBtn.addEventListener('click', () => {
+        if (mobileNav.classList.contains('hidden')) mobileNav.classList.remove('hidden');
+        else mobileNav.classList.add('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
